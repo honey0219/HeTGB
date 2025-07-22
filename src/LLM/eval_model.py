@@ -8,7 +8,7 @@ import json
 import ray
 import sys
 import os.path as osp
-sys.path.append("/home/lsj/sourceCode/llm4heg/src/LLM")
+sys.path.append("XXX/llm4heg/src/LLM")
 
 from fastchat.model.LLM4HeG import LLM4HeGForCausalLM
 from fastchat.conversation import SeparatorStyle, get_conv_template
