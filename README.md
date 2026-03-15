@@ -4,7 +4,7 @@ The code and datasets used for our paper "A Comprehensive Benchmark for Heteroph
 
 ## Data
 
-You can find both the raw and processed datasets at the following link on Hugging Face: [HeTGB](https://huggingface.co/datasets/jinxi0219/HeTGB).
+You can find both the raw and processed datasets at the following link on Hugging Face: [HeTGB](https://www.dropbox.com/scl/fi/iqc27ii8ogay3c145azdj/HeTGB.zip?rlkey=il60veasuvn6g5rkowq3et99a&st=a02i0nx8&dl=0).
 
 Each dataset is in `.npz` format and includes:
 `edges`, `node_labels`, `node_features`, `node_texts`, `label_texts`, `train_masks`, `val_masks`, `test_masks`.
