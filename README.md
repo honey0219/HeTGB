@@ -4,7 +4,7 @@ The code and datasets used for our paper "A Comprehensive Benchmark for Heteroph
 
 ## Data
 
-The datasets used in this work are included within the ARR submission archive.
+The datasets used in this work are available at [Hugging Face: HeTGB](https://huggingface.co/datasets/jinxi0219/HeTGB) and are also included within the ARR submission archive.
 
 Each dataset is in `.npz` format and includes:
 `edges`, `node_labels`, `node_features`, `node_texts`, `label_texts`, `train_masks`, `val_masks`, `test_masks`.
